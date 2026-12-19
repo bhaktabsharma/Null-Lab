@@ -59,7 +59,7 @@ Docker Desktop with the WSL2 backend; on Linux (including inside WSL2 or
 Kali), install Docker Engine normally.
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/bhaktabsharma/Null-Lab.git
 cd Null-Lab
 cp .env.example .env
 docker compose up --build
