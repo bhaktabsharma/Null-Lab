@@ -31,6 +31,7 @@
     "coverage:matrix": "tsx scripts/print-coverage-matrix.ts",
     "smoke": "bash scripts/smoke.sh",
     "docker:selftest": "bash scripts/docker-selftest.sh",
+    "doctor": "node scripts/doctor.js",
     "docs:labs": "tsx scripts/print-lab-catalogue.ts"
   },
   "devDependencies": {

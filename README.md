@@ -245,6 +245,16 @@ npm run docker:selftest    # EXPERIMENTAL docker runtime: build, run, inspect, c
 - [`SECURITY.md`](./SECURITY.md) — isolation model and how to report a
   real security issue in NULLLAB itself.
 
+### ☕ Support This Project
+
+If you find this project useful, consider supporting its development. Support is optional and helps maintain the project and create more free open-source cybersecurity and developer tools.
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/bhaktabsharma)
+
+[Buy me a coffee](https://www.buymeacoffee.com/bhaktabsharma)
+
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/bhaktabsharma)
+
 ## License
 
 MIT — see [`LICENSE`](./LICENSE).

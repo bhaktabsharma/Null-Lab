@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <rect width="1280" height="640" fill="#0B0C10"/>
+  <rect x="48" y="48" width="1184" height="544" rx="18" fill="#15171E" stroke="#262A36" stroke-width="2"/>
+  <text x="96" y="210" font-family="system-ui, sans-serif" font-size="60" font-weight="800" fill="#FAFAFA">NULLLAB</text>
+  <text x="96" y="275" font-family="system-ui, sans-serif" font-size="26" fill="#9CA3AF">Self-hosted web security labs with server-side verification</text>
+  <text x="96" y="340" font-family="monospace" font-size="20" fill="#8B5CF6">119 Labs  •  Burp-Friendly Targets  •  Fastify + React + Docker</text>
+</svg>
